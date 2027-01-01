@@ -4,6 +4,7 @@ game 'gta5'
 nui_callback_strict_mode 'false'
 
 name 'npwd_stats'
+author 'openlewa'
 description 'Stats, fitness, and hotzone values as NPWD phone app'
 version '1.0.0'
 lua54 'yes'
